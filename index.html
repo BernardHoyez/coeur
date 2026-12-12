@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Cœur</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#14060b">
+  <meta name="description" content="Un cœur en 3D tracé à partir de son équation, à faire tourner du doigt. Joyeux Noël !">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Cœur">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="scene" aria-label="Cœur en 3D, faites-le tourner avec le doigt"></canvas>
+
+  <header class="titre">
+    <h1>Joyeux Noël</h1>
+    <p id="consigne">Fais tourner le cœur du doigt</p>
+  </header>
+
+  <div id="chargement" class="chargement">Construction de la courbe…</div>
+
+  <footer class="bas">
+    <div class="equation" aria-label="Équation du cœur">
+      (x² + <sup>9</sup>⁄<sub>4</sub>y² + z² − 1)³ − x²z³ − <sup>9</sup>⁄<sub>80</sub>y²z³ = 0
+    </div>
+    <div class="boutons">
+      <button id="b-mode" type="button">Nuage de points</button>
+      <button id="b-battement" type="button" aria-pressed="true">Battement</button>
+      <button id="b-rejouer" type="button">Reconstruire</button>
+    </div>
+  </footer>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="heart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
